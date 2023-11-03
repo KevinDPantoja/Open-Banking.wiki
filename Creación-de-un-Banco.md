@@ -86,7 +86,7 @@ Podemos ver lo siguiente:
 * Solo se requiere un parametro en la URL y ese es indicar el USER_ID
 * Se requiere autenticación y el usuario debe ser superadministrador( Esto se logra en el momento de que recibimos el rol de CanCreateBank).
 
-## 2.1. Veamos un ejemplo practico
+## 2.1. Ejemplo practico
 
 Supongamos que queremos crear un customer, pero claro, segun la documentacion para crear un customer es necesario tener 2 roles:
 
