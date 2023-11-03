@@ -1,4 +1,4 @@
-## Configuración necesaria para interactuar con APIs de Open Bank Project
+# Configuración necesaria para interactuar con APIs de Open Bank Project
 
 A fin de hacer uso de las APIs de open bank project se requiere hacer una configuracion inicial. A continuacion se define la configuracion necesaria:
 
