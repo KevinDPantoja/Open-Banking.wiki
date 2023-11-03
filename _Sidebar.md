@@ -6,7 +6,7 @@ Proceso inicial
 
 Ejecución de pruebas
 
-* [Creación de un banco](creacion-banco)
+* [Creación de un banco](Creación-de-un-Banco)
 
 
 
