@@ -2,13 +2,15 @@
 
 A fin de hacer uso de las APIs de open bank project se requiere hacer una configuracion inicial. A continuacion se define la configuracion necesaria:
 
-### **1**. Ingresar en [openbankproject.com/](https://apisandbox.openbankproject.com/ "Open Bank Project")
+## **1. Ingreso al repositorio de APIs**
+
+Ingresar a [openbankproject.com/](https://apisandbox.openbankproject.com/ "Open Bank Project")
    
-### **2**. Crear una cuenta
+## **2. Crear una cuenta**
 
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/149597665/76138fc8-5c0e-4756-b981-1f0060a20eeb)
 
-### **3**. Obtener un API Key
+## **3. Obtener un API Key**
 
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/149597665/cbc384c2-382b-4775-8600-12fa526ae99f)
 
@@ -18,7 +20,7 @@ Despues de obtener un API Key deberia llegar un correo electronico de confirmaci
 
 **IMPORTANTE**, se debe guardar el *Consumer Key* y el *Consumer Secret* en un lugar seguro ya que no va a ser posible volver a conseguirlos despues y por lo tanto habria que borrar la aplicacion y volver a crear otra.
 
-### **4**.   Autenticarse
+## **4.   Autenticarse**
 
 Hay por lo menos dos opciones para probar las APIs:
 
@@ -27,7 +29,7 @@ Hay por lo menos dos opciones para probar las APIs:
 
 Si uno desea hacerlo en Postman es necesario autenticarse por medio de la creacion de un token, el cual permite un logueo desde Postman. Pero si vamos a hacer pruebas directamente desde la pagina de Open Bank Project no hace falta hacer la creacion del token, pues en el momento que uno inicia sesion ya cuenta como un usuario logueado. 
 
-#### **4.1**.  Autenticacion en Postman
+### **4.1.  Autenticacion en Postman**
 
 A la fecha(2/11/2023) en la documentacion aparece esta guia:
 
@@ -39,7 +41,7 @@ Tenengamos en cuenta que tal como indica la documentacion unicamente se debe ing
 
 Tengamos en cuenta que este Username y el password son los que se usaron para la creacion de la cuenta ( en el paso 2) de este tutorial) tal como indica la documentacion unicamente se debe ingresar el endpoint POST *https://apisandbox.openbankproject.com/my/logins/direct*  y ingresar los dos parametros Content-Type y directlogin.
 
-#### **4.2**.  Creacion de token
+### **4.2.  Creacion de token**
 
 Despues de ejecutar el request se deberia obtener lo siguiente:
 
@@ -47,7 +49,7 @@ Despues de ejecutar el request se deberia obtener lo siguiente:
 
 Este token se usara posteriormente en el llamado de las demas APIs de Open Bank Project en Postman, como se menciono previamente, en caso  de que se hagan pruebas directamente en la pagina de Open Bank Project no sera necesario generar este token pues al iniciar sesion ya se cuenta como un usuario autenticado.
 
-### **5**.   Obtener Rol CanCreateBank 
+## **5.   Obtener Rol CanCreateBank**
 
 A fin de ensayar las diferentes APIs de Open Bank Project hay algo que ellos requieren para hacer uso de la gran mayoria de APIs, y consiste en un concepto llamado los roles, Estos roles son  un requisito fundamental para lograr llamados 200 a los diferentes Endpoints, Y ¿en que consiste este Rol de CanCreateBank? Este es un rol muy importante porque tal como indica su nombre por medio de este rol se hace posible usar una API que permite crear un banco, asi es, ¡es posible crear un banco propio con las APIs de Open Bank Project! En el proceso de prueba y error pude ver que lo mas practico a fin de probar las diferentes APIs era primeramente usar un endpoint para crear un banco y luego de crear el banco ya se hacia posible lograr mas facilmente porbar las demas APIs, por ejemplo, Open Bank Project ofrece una API que permite crear clientes, pero claro, para poder crear un cliente se requiere un rol llamado CanCreateCustomer, sin embargo, la forma mas facil de obtener ese rol es primeramente tener el rol de CanCreateBank ya que teniendo ese rol uno mismo puede concederse a si mismo el rol de CanCreateCustomer, y es que hay una larga lista de roles que se requieren para diferentes APIs, otro ejemplo, hay una api que permite crear tarjetas, pero para usar esa api se requiere un rol llamado CanCreateCardsForBank, y teniendo en cuenta que actualmente (2/11/2023) Open Bank Project tiene 587 APIs, podemos decir que hay muchisimos roles, asi que concluimos que pero una forma sencilla de empezar es usar la API llamada Create Bank
 
