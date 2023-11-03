@@ -2,7 +2,7 @@
 
 Proceso inicial
 
-* [Configuración inicial](configuracion-inicial)
+* [Configuración inicial](Configuración-inicial)
 
 Ejecución de pruebas
 
