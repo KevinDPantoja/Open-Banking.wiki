@@ -1,0 +1,96 @@
+# 1. Creando un banco usando la api Create Bank
+
+Llegados a este punto y teniendo el rol de CanCreateBank ya estamos preparados para empezar a hacer uso de las APIs y teniendo ese rol podemos proceder a hacer la creacion de un banco usando la API llamada Create Bank. Hay por lo menos dos formas de hacer esto:
+
+* En Postman
+* En la pagina de Open Bank Project
+
+## 1.1. Veamos la forma de hacerlo en Postman:
+
+En la pagina de Open Bank Project no hay opcion para descargar una coleccion de postman, asi que es necesario crearla uno mismo, pero es sencillo de hacer, veamos lo que dice la documentacion y como lo podemos llevarlo a Postman, si nos dirigimos a la seccion de Create Bank veremos lo siguiente:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/d3ce80d6-e1af-40bb-838d-3e88486d8c0c)
+
+Como podemos ver en esa barra de texto vemos ciertos datos, pues, esos datos corresponden al body que se envia en el request asi que lo que debemos hacer es copiar ese body y ponerlo en el request de Postman, sin embargo, aqui les comparto el Body para que puedan copiarlo
+
+``` json
+{  
+	"id":"testkp",  
+	"bank_code":"CGHZ",  
+	"full_name":"full name string",  
+	"logo":"logo url",  
+	"website":"www.openbankproject.com",  
+	"bank_routings":[{    
+		"scheme":"scheme value",    
+		"address":""  
+        }]
+}
+```
+
+Es de notar que uno puede modificar el body y cambiar el id, el bank_code, full_name y demas parametros. Asi quedaria:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/63d0d21f-51a8-446d-a1ae-b2d54497153f)
+
+Ahora procedemos a configurar el Header, la documentacion dice lo siguiente respecto al Header:
+
+``` json
+{  
+	"Accept-Charset": "UTF-8"
+	"Accept": "application/json"
+	"content-type": "application/json;charset=utf-8"
+}
+```
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/18340c7e-1c7f-427d-b0c2-7e5bc4e8df45)
+
+Asi quedaria en Postman:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/802f375e-389f-4159-b1a9-3382ff369fb2)
+
+Sin embargo, es de notar que tal como se menciono anteriormente, en vista de que aqui estamos en postman es necesario autenticarse para evitar un error de autenticacion, y esto se logra ingresando ese parametro *directlogin* y como observamos es importante poner el token generado previamente en el paso 4.2 y de esta forma ya estaremos autenticados desde postman.
+
+En caso de que el banco ya exista obtendremos un error 400:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/58ba1cef-b9e6-4785-b504-d34b23943cd7)
+
+Asi que seria necesario cambiar el id del banco en el body.
+
+## 1.2. Respuesta en Postman
+
+Perfecto! ya tenemos la creacion de un banco, a continuacion se pueden ver los parametros en la respuesta JSON
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/6467df63-032d-481c-a44f-a07be458dc58)
+
+Observemos algo adicional que aparece en la documentacion:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/2dd905ac-cca3-4b8d-8b2c-7a9a00ed769b)
+
+Esto quiere decir que al momento de crear un banco se recibe automaticamente el rol de *CanCreateEntitlementAtOneBank* y esto se puede verificar en el correo electronico:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/63e33927-0011-4eca-8ade-bd20137b94da)
+
+Y esto nos lleva a algo importante, veamos:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/0507e065-70c3-4034-a445-4d56ed4903a9)
+
+Aqui dice que *"el Usuario puede gestionar el banco que crea y asignar Roles a otros Usuarios"* y como ya hemos mencionado los roles son muy importantes para poder ensayar las APIs, ahora bien, hay una API llamada **Add Entitlement for a User**, y esta API es muy importante porque por medio de ella vamos a poder empezar a agregar los roles que vayamos necesitando, y es que hay muchisimos roles, es una lista muy larga. 
+
+# 2. Haciendo uso de la API *Add Entitlement for a User*
+
+Veamos lo que dice la documentacion:
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/483b2d43-db44-46bb-a0aa-d7d37da8f867)
+
+Podemos ver lo siguiente:
+
+* Solo se requiere un parametro en la URL y ese es indicar el USER_ID
+* Se requiere autenticación y el usuario debe ser superadministrador( Esto se logra en el momento de que recibimos el rol de CanCreateBank).
+
+## 2.1. Veamos un ejemplo practico
+
+Supongamos que queremos crear un customer, pero claro, segun la documentacion para crear un customer es necesario tener 2 roles:
+
+* CanCreateCustomer
+* CanCreateCustomerAtAnyBank
+
+Usemos la API **Add Entitlement for a User** para concedernos esos roles.
