@@ -145,16 +145,18 @@ En caso de que ese rol ya este agregado aparecerá un error 400 indicando que es
 Procedamos a crear la cuenta bancaria, 
 
 ``` json
+
+
 {  
     "user_id":"Aqui pueden agregar el USER_ID especifico a su cuenta de OBP",
-    "label":"My Account",
+    "label":"Kevin Account",
     "product_code":"1234BW", 
-     "balance":{    "currency":"EUR",
+     "balance":{    "currency":"COP",
                     "amount":"0"  },  
                     "branch_id":"DERBY6",
                     "account_routings":[{    
                         "scheme":"AccountNumber", 
-                        "address":"4930396"  
+                        "address":"Calle 123 # 12-53"  
                 }]       
 }
 ```
@@ -163,6 +165,9 @@ En caso de ingresar un USER_ID erróneo aparecerá un error 404
 
 
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/eedc4ba3-839d-44a4-99bf-45f42d81370d)
+
+
+
 
 
 
