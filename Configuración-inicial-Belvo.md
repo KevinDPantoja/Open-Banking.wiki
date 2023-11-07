@@ -27,8 +27,7 @@ Al ingresar los datos de la cuenta se redirecciona nuevamente al correo con un l
 ## **5. Obtención API Keys**
  
 Dentro de la plataforma de Belvo, en su menú de opciones, daremos clic en Developers, seleccionaremos API Keys para obtener datos de ingreso a los servicios de Open Banking prueba. Ver Imagen 6.
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/e1b37297-5ab8-4cc4-9107-1290a50b6f0a)
-
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/4781b397-c51f-49bf-9b1f-dc2d97d504c1)
  
 ## **6. Configuración Postman**
  
