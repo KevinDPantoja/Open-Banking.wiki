@@ -144,6 +144,21 @@ En caso de que ese rol ya este agregado aparecerá un error 400 indicando que es
 
 Procedamos a crear la cuenta bancaria, 
 
+``` json
+{  
+    "user_id":"Aqui pueden agregar el USER_ID especifico a su cuenta de OBP",
+    "label":"My Account",
+    "product_code":"1234BW", 
+     "balance":{    "currency":"EUR",
+                    "amount":"0"  },  
+                    "branch_id":"DERBY6",
+                    "account_routings":[{    
+                        "scheme":"AccountNumber", 
+                        "address":"4930396"  
+                }]       
+}
+```
+
 
 
 
