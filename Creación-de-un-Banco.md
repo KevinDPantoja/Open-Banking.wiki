@@ -139,7 +139,10 @@ En caso de que ese rol ya este agregado aparecerá un error 400 indicando que es
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/841aea7d-6b44-4783-a1a4-f4526f0f53e5)
 
 
+## 2.2. Ejecutar request para crear cuenta bancaria
 
+
+Procedamos a crear la cuenta bancaria, 
 
 
 
