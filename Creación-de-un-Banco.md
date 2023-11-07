@@ -175,8 +175,49 @@ La creación de la cuenta quedaría así:
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/d5602a68-0e07-419b-97bc-c019a3383181)
 
 
-También podemos ver todas las cuentas que han sido creadas para un banco por medio de la API [Get Accounts at Bank](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-getPrivateAccountsAtOneBank) 
 
+También podemos ver todas las cuentas que han sido creadas para un banco por medio de la API [Get Accounts at Bank](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-getPrivateAccountsAtOneBank) Y obtenemos la siguiente respuesta:
+
+
+``` json
+
+[
+    {
+        "id": "0ab4563b-6f98-4274-99b3-64cc1e65a233",
+        "label": "My Account",
+        "bank_id": "BancoTest",
+        "views_available": [
+            {
+                "id": "ManageCustomViews",
+                "short_name": "Managecustomviews",
+                "is_public": false
+            },
+            {
+                "id": "owner",
+                "short_name": "Owner",
+                "is_public": false
+            }
+        ]
+    },
+    {
+        "id": "92c4040e-070e-427e-8a95-2ab886babd87",
+        "label": "Kevin Account",
+        "bank_id": "BancoTest",
+        "views_available": [
+            {
+                "id": "ManageCustomViews",
+                "short_name": "Managecustomviews",
+                "is_public": false
+            },
+            {
+                "id": "owner",
+                "short_name": "Owner",
+                "is_public": false
+            }
+        ]
+    }
+]
+```
 
 
 
