@@ -9,6 +9,7 @@
 
 * [Configuración inicial](Configuración-inicial)
 * [Creación de un banco](Creación-de-un-Banco)
+* [Transacciones](Transacciones)
 
 **Belvo**
 
