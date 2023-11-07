@@ -175,10 +175,8 @@ La creación de la cuenta quedaría así:
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/d5602a68-0e07-419b-97bc-c019a3383181)
 
 
+También podemos ver todas las cuentas que han sido creadas para un banco por medio de la API [Get Accounts at Bank](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-getPrivateAccountsAtOneBank) 
 
-<span style="color:orange">orange</span>  
-<span style="color:lime">lime</span>  
-<font color='red'>rojo</font>
 
 
 
