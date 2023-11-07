@@ -33,6 +33,6 @@ Dentro de la plataforma de Belvo, en su menú de opciones, daremos clic en Devel
  
 Como se observa en la Imagen 7, en botón azul de “Generate API Keys”, daremos clic, obteniendo como resultado; dos datos de acceso: el  secret_Id y el secret_password.
 
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/e1b37297-5ab8-4cc4-9107-1290a50b6f0a)
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/0138d179-a60a-49b0-9442-1c16b0cf3620)
 
 
