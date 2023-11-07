@@ -15,19 +15,18 @@ Para usar el Developer Portal de Davivienda, necesitará los siguientes requisit
 Para crear una cuenta de desarrollador, siga estos pasos:
 
 1.	Vaya al portal de desarrolladores de [Davivienda](https://conectesunegocio.daviplata.com/es).
-2.	Haga clic [Aqui](https://conectesunegocio.daviplata.com/es/user/register)
- o en el botón "Registrarse".
+2.	Haga clic en el botón ["Registrarse"](https://conectesunegocio.daviplata.com/es/user/register).
 3.	Complete el formulario de registro.
-4.	Haga clic en el botón "Registrarse".
+4.	Haga clic en el botón **"Crear nueva cuenta"**.
 
 
 ## Paso  2- Iniciar sesión en el portal
 
 Para iniciar sesión en el portal, siga estos pasos:
 1.	Vaya al portal de desarrolladores de Davivienda.
-2.	Haga clic en el botón "Iniciar sesión".
+2.	Haga clic en el botón ["Iniciar sesión"](https://conectesunegocio.daviplata.com/es/user/login).
 3.	Ingrese su nombre de usuario y contraseña.
-4.	Haga clic en el botón "Iniciar sesión".
+4.	Haga clic en el botón **"Ingresar"**.
 
 
 ## Paso 3 - Explorar APIs
