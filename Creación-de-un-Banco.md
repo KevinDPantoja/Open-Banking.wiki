@@ -127,7 +127,20 @@ Y así se vería en el portal web de OBP
 
 
 
-Perfecto! Ya teniendo el USER_ID podemos usarlo para crear el rol de crear una cuenta:
+Perfecto! Ya teniendo el USER_ID podemos usarlo para crear el rol de crear una cuenta, Asi quedaria en Postman:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/962a2729-d5b7-40a7-8262-c36b7477e866)
+
+
+En caso de que ese rol ya este agregado aparecerá un error 400 indicando que ese rol ya había sido agregado, veamos:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/841aea7d-6b44-4783-a1a4-f4526f0f53e5)
+
+
+
+
 
 
 
