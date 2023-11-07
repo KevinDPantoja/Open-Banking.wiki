@@ -107,3 +107,29 @@ Pero claro, segun la documentacion para crear una cuenta es necesario tener 1 ro
 * CanCreateAccount 
 
 Usemos la API **Add Entitlement for a User** para concedernos ese rol.
+
+Veamos lo que dice la documentacion:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/f09f4c71-862d-487e-b77c-00ea5be1cad8)
+
+
+Algo que podemos destacar según aparece en el recuadro rojo es que se requiere un parámetro en la URL, este parámetro se debe especificar en el URL. Ahora bien, ¿De donde podemos obtener este parámetro llamado USER_ID?. Este parametro lo obtenemos de una API llamada [Get User Id (Current)](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-getCurrentUserId), Unicamente debemos ejecutarla y por medio de un GET nos trae el USER_ID que se requiere para concedernos el rol de crear una cuenta. Veamos:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/4b3fa981-8a7b-41c7-bc6a-e223cb40bfc6)
+
+
+Y así se vería en el portal web de OBP
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/2919ea41-d3cd-424e-a5e2-5759b67ae1d4)
+
+
+
+Perfecto! Ya teniendo el USER_ID podemos usarlo para crear el rol de crear una cuenta:
+
+
+
+
+
