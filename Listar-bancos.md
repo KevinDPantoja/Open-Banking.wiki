@@ -1,5 +1,4 @@
-[14:25] Jonhatan G. Romero Calderon
-Buenas Tardes my Tefys, me colaboras Para consumir la lista de bancos que tiene Belvo en su ambiente de Sandbox, realizaremos los siguientes pasos:
+## Para consumir la lista de bancos que tiene Belvo en su ambiente de Sandbox, realizaremos los siguientes pasos:
  
  
 ## **1. Consideraciones**
