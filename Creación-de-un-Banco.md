@@ -220,6 +220,7 @@ También podemos ver todas las cuentas que han sido creadas para un banco por me
 ```
 
 
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/59a77ba6-6c2f-4a5b-9ef5-b7594b5bb342)
 
 
