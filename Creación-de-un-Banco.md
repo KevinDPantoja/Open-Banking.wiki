@@ -170,9 +170,7 @@ En caso de ingresar un USER_ID erróneo aparecerá un error 404
 La creación de la cuenta quedaría así:
 
 
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/7deffa47-57f6-41a5-922f-5b0fb8ac0ee9)
-
-
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/d5602a68-0e07-419b-97bc-c019a3383181)
 
 
 
