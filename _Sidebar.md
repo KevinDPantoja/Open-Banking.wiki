@@ -4,7 +4,7 @@
 
 * [Titulo1](Titulo1)
 
-**Bancolombia**
+**Open Bank Project**
 
 * [Configuración inicial](Configuración-inicial)
 * [Creación de un banco](Creación-de-un-Banco)
