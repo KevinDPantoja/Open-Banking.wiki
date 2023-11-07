@@ -164,6 +164,7 @@ Procedamos a crear la cuenta bancaria,
 En caso de ingresar un USER_ID erróneo aparecerá un error 404
 
 
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/c3d588b2-445c-48c1-9339-fbaeea27a848)
 
 
