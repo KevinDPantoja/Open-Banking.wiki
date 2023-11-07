@@ -1,1 +1,36 @@
-dfbhsdrthjdr
+## Guía de Inicio para el Portal de Desarrolladores de Davivienda
+
+El **objetivo** de esta guía es proporcionar instrucciones sobre cómo usar el Developer Portal de Davivienda para desarrolladores. El portal ofrece una serie de recursos para ayudar a los desarrolladores a crear aplicaciones que se integran con los servicios de Davivienda.
+
+
+## Requisitos
+
+Para usar el Developer Portal de Davivienda, necesitará los siguientes requisitos:
+- Una cuenta de desarrollador de Davivienda. Puede crear una cuenta en el portal.
+- Un conocimiento básico de programación.
+
+
+##  Paso  1 - Cree una cuenta de desarrollador de Davivienda.                                              
+
+Para crear una cuenta de desarrollador, siga estos pasos:
+
+1.	Vaya al portal de desarrolladores de Davivienda.
+2.	Haga clic en el botón "Registrarse".
+3.	Complete el formulario de registro.
+4.	Haga clic en el botón "Registrarse".
+
+
+## Paso  2- Iniciar sesión en el portal
+
+Para iniciar sesión en el portal, siga estos pasos:
+1.	Vaya al portal de desarrolladores de Davivienda.
+2.	Haga clic en el botón "Iniciar sesión".
+3.	Ingrese su nombre de usuario y contraseña.
+4.	Haga clic en el botón "Iniciar sesión".
+
+
+## Paso 3 - Explorar APIs
+- **API Pago DaviPlata :** Permite a los usuarios realizar pagos a demanda de productos y servicios utilizando la billetera digital DaviPlata. El pago se realiza mediante un código de confirmación que se envía al usuario por SMS.
+- **Pago Recurrente V2:**  Estas API que permite a los usuarios realizar pagos recurrentes de productos y servicios utilizando la billetera digital DaviPlata.
+
+## Paso 4-Registre su aplicación
