@@ -88,7 +88,21 @@ Podemos ver lo siguiente:
 
 ## 2.1. Creando una cuenta bancaria
 
-Supongamos que queremos crear una cuenta bancaria, pero claro, segun la documentacion para crear una cuenta es necesario tener 1 rol:
+Supongamos que queremos crear una cuenta bancaria ligada a un banco especifico, Esta cuenta bancaria tendrá varios atributos en la respuesta JSON, a continuación muestro algunos de ellos:
+
+* account_id
+* user_id
+* label
+* product_code
+* balance
+* currency
+* amount
+* branch_id
+* account_routings
+* address
+
+
+Pero claro, segun la documentacion para crear una cuenta es necesario tener 1 rol:
 
 * CanCreateAccount 
 
