@@ -37,3 +37,11 @@ Analice las APIs y su documentación para saber cómo puede utilizarlas en sus a
 
 ## Paso 4-Registre su aplicación
 
+
+1.  En el menú, haga clic en la pestaña [Aplicaciones](https://conectesunegocio.daviplata.com/es/user/apps) .
+2.  Haga clic en el botón **Crear aplicación** .
+3.  En los campos **Nombre de la aplicación** , **Descripción** y **Logotipo** , proporcione la información correspondiente.
+4.  En la opción **APIs**, haga clic en la casilla de **Pago con DaviPlata**.
+5.  Haga clic en el botón **Crear aplicación**.
+
+**Una vez creada la aplicación, haz clic en el nombre de la aplicación. Se mostrarán las "Credenciales": el "Consumer Key" y el "Consumer Secret", los cuales usaremos más adelante. Ambos datos están ocultos, por lo que debes hacer clic en el botón "Ojo" para verlos.**
