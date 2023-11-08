@@ -11,6 +11,7 @@
 * [Creación de un banco](Creación-de-un-Banco)
 * [Transacciones](Transacciones)
 * [Ejemplo Practico](Ejemplo-Practico)
+* [Resumen APIs utilizadas](Resumen-APIs-utilizadas)
 
 **Belvo**
 
