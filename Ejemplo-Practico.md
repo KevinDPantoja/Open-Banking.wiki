@@ -11,7 +11,9 @@ Perfecto!, entonces el banco se llama Banco Star, el cual tiene un id, un códig
 
 Ahora creemos cuentas bancarias vinculadas al Banco Star
 
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/4440385e-d0d6-4a45-b6f0-361f571ae541)
+
 
 Vemos que esta cuenta tiene diferentes atributos como:
 
