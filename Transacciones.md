@@ -64,7 +64,7 @@ Veamos la respuesta:
 
 ``` json
 {
-    "id": "fbcab6ce-4694-4cd7-9905-35e5bfd3c69a",
+    "id": "aa4f5354-f3af-454c-8095-27122a3be4a9",
     "type": "ACCOUNT",
     "from": {
         "bank_id": "BancoTest",
@@ -79,14 +79,14 @@ Veamos la respuesta:
             "currency": "EUR",
             "amount": "1"
         },
-        "description": "this is for work"
+        "description": "Este es un ejemplo de prueba"
     },
     "transaction_ids": [
-        "1d2619e9-5372-4235-9767-f8c07aa516de"
+        "61c5f36a-2f1c-475e-b089-ad573303d660"
     ],
     "status": "COMPLETED",
-    "start_date": "2023-11-08T14:28:17Z",
-    "end_date": "2023-11-08T14:28:17Z",
+    "start_date": "2023-11-08T15:53:14Z",
+    "end_date": "2023-11-08T15:53:14Z",
     "challenges": [],
     "charge": {
         "summary": "Total charges for completed transaction",
