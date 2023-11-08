@@ -56,11 +56,11 @@
 
 4.  En la sección de Cuerpo, elige la opción Raw e introduce el siguiente código:
     
-
 ```
 grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=daviplata
 
 ```
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/2e99bd39-8102-4cdc-a24b-6621572b0066)
 
 5.  En este caso es necesario realizar el cambio en esta línea del Client ID (Es el mismo consumer Key encontrado en su aplicación) y del Client Secret (Es el mismo Consumer Secret encontrado en su aplicación) a partir de la información creada por la aplicación, más abajo encontramos la información del SCOPE el cual aparece relacionado y también debe ser cargado dentro de esta línea, en el ejemplo el de "daviplata".
     
