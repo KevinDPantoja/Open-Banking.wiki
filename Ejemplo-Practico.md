@@ -22,5 +22,5 @@ Vemos que esta cuenta tiene diferentes atributos como:
 * Un balance que incluye el tipo de moneda y un monto de dinero en esa cuenta
 * Y una dirección, entre otros
 
-Es de aclarar que es posible agregar mas atributos a una cuenta por medio de una API llamada [Create Account Attribute](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv3_1_0-createAccountAttribute).
+Es de aclarar que es posible agregar mas atributos a una cuenta por medio de una API llamada [Create Account Attribute](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv3_1_0-createAccountAttribute) y asi podremos agregar los atributos que deseemos.
 
