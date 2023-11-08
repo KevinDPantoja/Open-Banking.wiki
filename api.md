@@ -1,0 +1,46 @@
+## APIs Pago con DaviPlata
+
+**Prerrequisitos**
+
+-   Contar con una cuenta de desarrollador registrada en el Portal de Desarrolladores de Davivienda.
+-   Haber descargado e instalado Postman.
+-   Contar con el certificado SSL para invocar las API.[Descargar](https://conectesunegocio.daviplata.com/sites/default/files/2023-01/DaviviendaLab_2023.zip)
+
+## Paso 1- Configurar el certificado SSL en Postman**
+
+1.  Ingrese a Postman.
+3.  Haz clic en el icono de la llave **"Configuración"**.
+4.  En la pestaña **"Certificados"** haz clic en la opción **"Agregar certificado"**.
+5.  Agrega el host que es **"apislab.daviplata.com"**.
+6.  En el espacio donde dice **"CRT"** selecciona el archivo con la extensión **".cer "**.
+7.  En el espacio donde dice **"KEY"** selecciona el archivo con la extensión **".pem "**.
+8.  En el espacio donde dice **"PFX"** no selecciona nada.
+9.  Los campos **"Archivo PFX"** y **"Frase de contraseña"** deben estar en blanco.
+
+## **Paso 2: Crear una colección en Postman**
+
+1.  En el menú vertical del lado izquierdo, dentro de la pestaña "Colecciones" haz clic en el botón "+ Nueva Colección".
+2.  En la ventana que se abre, asigna un nombre en el campo "Name" y haz clic en el botón "Create".
+
+## **Paso 3: Agregar la API OAUTH SERVER2SERVER**
+
+1.  Abre la colección creada y haz clic en la opción el botón de "... ", después de esto haz clic en la opción de "Agregar solicitud".
+    
+2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (1_Servidor2Servidor).
+    
+3.  Dentro de esta documentación tendremos en cuenta la siguiente información a cargar dentro de Postman:
+    
+    -   El método lo encontramos dentro de la documentación el cual es POST.
+    -   La URL (ENDPOINT) a cargar es: https: //apislab. daviplata. com/oauth2Provider/type1/v1/token
+    -   Los Headers los cuales están cargados en el mismo espacio de la URL en este es necesario cargar el campo de KEY y el campo de VALUE dentro de Postman.
+4.  En la sección de Cuerpo, elige la opción Raw e introduce el siguiente código:
+    
+
+```
+grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=daviplata
+
+```
+
+5.  En este caso es necesario realizar el cambio en esta línea del Client ID (Es el mismo consumer Key encontrado en su aplicación) y del Client Secret (Es el mismo Consumer Secret encontrado en su aplicación) a partir de la información creada por la aplicación, más abajo encontramos la información del SCOPE el cual aparece relacionado y también debe ser cargado dentro de esta línea, en el ejemplo el de "daviplata".
+    
+6.  Al tener cargada esta información podemos realizar el consumo de la API, para este proceso debemos dar clic en el Postman en el botón "Enviar".
