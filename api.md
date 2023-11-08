@@ -10,6 +10,8 @@
 
 1.  Ingrese a Postman.
 3.  Haz clic en el icono de la llave **"Configuración"**.
+
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/66857ba2-cb18-487c-9071-209bc8b6b999)
 
 4.  En la pestaña **"Certificados"** haz clic en la opción **"Agregar certificado"**.
