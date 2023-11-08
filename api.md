@@ -42,7 +42,7 @@
 
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/edaa6f1f-a546-4f3b-a8a4-b1a20791b324)
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/57b64d01-0408-4b34-b319-2e5553b2a888)
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/7e888ac0-319b-4be0-89f5-b8be6ec94a1d)
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/e5c1c7c9-9eda-43c9-ac5b-56a63793f50c)
 
 
     
@@ -51,6 +51,9 @@
     -   El método lo encontramos dentro de la documentación el cual es POST.
     -   La URL (ENDPOINT) a cargar es: https://apislab.daviplata.com/oauth2Provider/type1/v1/token
     -   Los Headers los cuales están cargados en el mismo espacio de la URL en este es necesario cargar el campo de KEY y el campo de VALUE dentro de Postman.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/bcada4c5-03af-4401-9ffe-53e68f0a84f9)
+
+
 4.  En la sección de Cuerpo, elige la opción Raw e introduce el siguiente código:
     
 
