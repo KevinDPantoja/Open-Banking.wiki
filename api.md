@@ -10,17 +10,24 @@
 
 1.  Ingrese a Postman.
 3.  Haz clic en el icono de la llave **"Configuración"**.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/45fe8814-cf66-457f-adfc-2972967efcf5)
 4.  En la pestaña **"Certificados"** haz clic en la opción **"Agregar certificado"**.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/d8c34c34-24f4-44e0-811b-ce7414cec5ca)
+
 5.  Agrega el host que es **"apislab.daviplata.com"**.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/cd1f2aac-7e3d-49b4-b19e-7dc5b577020e)
+
 6.  En el espacio donde dice **"CRT"** selecciona el archivo con la extensión **".cer "**.
 7.  En el espacio donde dice **"KEY"** selecciona el archivo con la extensión **".pem "**.
 8.  En el espacio donde dice **"PFX"** no selecciona nada.
 9.  Los campos **"Archivo PFX"** y **"Frase de contraseña"** deben estar en blanco.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/3b5972b4-48c5-4ea3-9fd5-24e64824e40a)
 
 ## **Paso 2: Crear una colección en Postman**
 
 1.  En el menú vertical del lado izquierdo, dentro de la pestaña "Colecciones" haz clic en el botón "+ Nueva Colección".
 2.  En la ventana que se abre, asigna un nombre en el campo "Name" y haz clic en el botón "Create".
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/db5d0370-21c4-4d17-a51a-6dc27524a4cf)
 
 ## **Paso 3: Agregar la API OAUTH SERVER2SERVER**
 
