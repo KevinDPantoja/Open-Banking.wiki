@@ -30,7 +30,14 @@ Creemos otra cuenta:
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/ddf7fb28-2953-4192-b846-da73417cf251)
 
 
-A diferencia de la otra cuenta esta tiene tipo de moneda USD o dólares americanos.
+A diferencia de la otra cuenta esta tiene tipo de moneda USD o dólares americanos. Ahora bien, ¿es posible ver las cuentas que tiene un banco? Claro que si, veamos:
 
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/9e2cd39b-a19b-4dc7-bdd2-ec08f810750c)
+
+
+## Transacciones 
+
+Como podemos ver, esas cuentas tienen un monto de cero, hagamos transferencias
 
 
