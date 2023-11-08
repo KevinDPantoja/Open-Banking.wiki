@@ -15,4 +15,4 @@ Endpoints:
 | GET        | Get User (Current) | `/obp/v5.1.0/users/current`   | Obtiene los datos del usuario que se encuentra autenticado |
 | GET        | Get User id (Current) | `/obp/v5.1.0/users/current/user_id`   | Obtiene el `USER_ID` del usuario que se encuentra autenticado |
 | GET        | Get Accounts at Bank | `/obp/v5.1.0/banks/BANK_ID/accounts`   | Devuelve la lista de cuentas a las que el usuario tiene acceso, en el banco identificado con `BANK_ID`  |
-| GET        | Get Account Balances | `/obp/v5.1.0/banks/BANK_ID/accounts/ACCOUNT_ID`   | Obtiene los datos del balance de una cuenta bancaria, identificada con `ACOUNT_ID` de un banco identificado con `BANK_ID`  |
+| GET        | Get Account Balances | `/obp/v5.1.0/banks/BANK_ID/accounts/ACCOUNT_ID`   | Obtiene los datos del balance de una cuenta bancaria, identificada con `ACCOUNT_ID` de un banco identificado con `BANK_ID`  |
