@@ -5,11 +5,20 @@ Supongamos que queremos crear un banco al cual deseamos vincular cuentas bancari
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/9f36dffb-e036-4d9b-af6e-30151cbfbcdb)
 
 
-Perfecto!, entonces el banco se llama Banco Star, el cual tiene un id, un código de banco, logo, sitio web y una dirección. 
+Perfecto!, entonces el banco se llama Banco Star, el cual tiene un id, un código de banco, logo, sitio web y una dirección.
 
 ## Creación de las cuentas bancarias
 
 Ahora creemos cuentas bancarias vinculadas al Banco Star
 
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/4440385e-d0d6-4a45-b6f0-361f571ae541)
 
+Vemos que esta cuenta tiene diferentes atributos como:
+
+* El dueño de la cuenta
+* La moneda que maneja
+* Un balance que incluye el tipo de moneda y un monto de dinero en esa cuenta
+* Y una dirección, entre otros
+
+Es de aclarar que es posible agregar mas atributos a una cuenta por medio de una API llamada [Create Account Attribute](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv3_1_0-createAccountAttribute)
 
