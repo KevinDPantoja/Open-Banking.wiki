@@ -39,6 +39,9 @@
 
     
 2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (1_Servidor2Servidor).
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/edaa6f1f-a546-4f3b-a8a4-b1a20791b324)
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/57b64d01-0408-4b34-b319-2e5553b2a888)
+
     
 3.  Dentro de esta documentación tendremos en cuenta la siguiente información a cargar dentro de Postman:
     
