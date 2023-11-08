@@ -24,3 +24,13 @@ Vemos que esta cuenta tiene diferentes atributos como:
 
 Es de aclarar que es posible agregar mas atributos a una cuenta por medio de una API llamada [Create Account Attribute](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv3_1_0-createAccountAttribute) y asi podremos agregar los atributos que deseemos.
 
+Creemos otra cuenta:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/ddf7fb28-2953-4192-b846-da73417cf251)
+
+
+A diferencia de la otra cuenta esta tiene tipo de moneda USD o dólares americanos.
+
+
+
