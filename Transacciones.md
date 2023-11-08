@@ -99,7 +99,8 @@ Veamos la respuesta:
 
 ```
 
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/14fb93d4-2fa0-4153-a378-86c0ae3cd066)
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/a8e05e3b-d711-4fe9-bb50-c9677fa3b795)
+
 
 
 
