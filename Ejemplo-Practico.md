@@ -38,6 +38,23 @@ A diferencia de la otra cuenta esta tiene tipo de moneda USD o dólares american
 
 ## Transacciones 
 
-Como podemos ver, esas cuentas tienen un monto de cero, hagamos transferencias
+Como podemos ver, esas cuentas tienen un monto de cero, como ya hemos visto podemos usar la API [Create Transaction Request (ACCOUNT)](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-createTransactionRequestAccount) para hacer transferencias, hagamos una transferencia de 4 euros a la cuenta de David Vergara, veamos:
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/b593a646-19c2-4e74-ac23-df7796e1be9a)
+
+
+Ahora veamos el balance de la cuenta usando la API [Get Account Balances](https://apiexplorersandbox.openbankproject.com/?locale=en_GB#OBPv4_0_0-getBankAccountBalances)
+
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/117990470/3e3bcfad-6ada-4815-90ac-51c81f82d5bf)
+
+
+Es interesante que en la respuesta vemos que el monto total de esa cuenta es de 4.3 y es que internamente las APIs de Open Banking Project hacen una conversión de moneda, de manera que como en este caso hicimos una transferencia de 4 euros eso equivale a 4.3 dolares.
+
+
+
+
+
 
 
