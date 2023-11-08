@@ -34,7 +34,9 @@
 
 ## **Paso 3: Agregar la API OAUTH SERVER2SERVER**
 
-1.  Abre la colección creada y haz clic en la opción el botón de "... ", después de esto haz clic en la opción de "Agregar solicitud".
+1.  Abre la colección creada y haz clic en la opción el botón de **"..."**, después de esto haz clic en la opción de **"Add Request"**.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/9cffdb3a-6745-4f65-ac43-ea972b9d5e52)
+
     
 2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (1_Servidor2Servidor).
     
