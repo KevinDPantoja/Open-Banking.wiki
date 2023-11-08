@@ -58,7 +58,47 @@ En donde:
 
 ```
 
-Ahora bien, en Postman se vería así:
+####  Respuesta JSON
+
+Veamos la respuesta:
+
+``` json
+{
+    "id": "fbcab6ce-4694-4cd7-9905-35e5bfd3c69a",
+    "type": "ACCOUNT",
+    "from": {
+        "bank_id": "BancoTest",
+        "account_id": "ceb56fac-1865-4199-837a-2ba0fed01899"
+    },
+    "details": {
+        "to_sandbox_tan": {
+            "bank_id": "BancoTest",
+            "account_id": "ceb56fac-1865-4199-837a-2ba0fed01899"
+        },
+        "value": {
+            "currency": "EUR",
+            "amount": "1"
+        },
+        "description": "this is for work"
+    },
+    "transaction_ids": [
+        "1d2619e9-5372-4235-9767-f8c07aa516de"
+    ],
+    "status": "COMPLETED",
+    "start_date": "2023-11-08T14:28:17Z",
+    "end_date": "2023-11-08T14:28:17Z",
+    "challenges": [],
+    "charge": {
+        "summary": "Total charges for completed transaction",
+        "value": {
+            "currency": "EUR",
+            "amount": "2.0"
+        }
+    }
+}
+
+```
+
 
 
 
