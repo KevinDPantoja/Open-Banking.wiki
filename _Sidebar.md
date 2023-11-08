@@ -3,7 +3,7 @@
 **Davivienda**
 
 * [Configuración inicial](Configuración-inicial-Daviplata)
-* [Creación de un banco](Creación-de-un-Banco)
+* [Creación de un banco](api)
 
 **Open Bank Project**
 
