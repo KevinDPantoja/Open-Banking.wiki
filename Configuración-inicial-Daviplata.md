@@ -23,7 +23,7 @@ Para crear una cuenta de desarrollador, siga estos pasos:
 ## Paso  2- Iniciar sesión en el portal
 
 Para iniciar sesión en el portal, siga estos pasos:
-1.	Vaya al portal de desarrolladores de Davivienda. [![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/f02d775f-e09f-4ce1-be2a-e0250f88958e)
+1.	Vaya al portal de desarrolladores de Davivienda. ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/f02d775f-e09f-4ce1-be2a-e0250f88958e)
 2.	Haga clic en el botón ["Iniciar sesión"](https://conectesunegocio.daviplata.com/es/user/login).
 3.	Ingrese su nombre de usuario y contraseña.
 4.	Haga clic en el botón **"Ingresar"**.
