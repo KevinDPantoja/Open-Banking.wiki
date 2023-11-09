@@ -60,7 +60,7 @@
 grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=daviplata
 
 ```
-![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/2e99bd39-8102-4cdc-a24b-6621572b0066)
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/5590f7e4-ad18-4918-965e-9dc2b9b0e88d)
 
 5.  En este caso es necesario realizar el cambio en esta línea del Client ID (Es el mismo consumer Key encontrado en su aplicación) y del Client Secret (Es el mismo Consumer Secret encontrado en su aplicación) a partir de la información creada por la aplicación, más abajo encontramos la información del SCOPE el cual aparece relacionado y también debe ser cargado dentro de esta línea, en el ejemplo el de "daviplata".
     
