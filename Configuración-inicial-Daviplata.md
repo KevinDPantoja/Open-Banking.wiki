@@ -36,6 +36,7 @@ Analice las APIs y su documentación para saber cómo puede utilizarlas en sus a
 
 - **API Pago DaviPlata :** Permite a los usuarios realizar pagos a demanda de productos y servicios utilizando la billetera digital DaviPlata. El pago se realiza mediante un código de confirmación que se envía al usuario por SMS.
 - **Pago Recurrente V2:**  Estas API que permite a los usuarios realizar pagos recurrentes de productos y servicios utilizando la billetera digital DaviPlata.
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/c0b36ae9-ced5-41f6-a8f8-22ca7500c4df)
 
 ## Paso 4-Registre su aplicación
 
