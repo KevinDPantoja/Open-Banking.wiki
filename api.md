@@ -54,7 +54,7 @@
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/bcada4c5-03af-4401-9ffe-53e68f0a84f9)
 
 
-4.  En la sección de Cuerpo, elige la opción Raw e introduce el siguiente código:
+4.  En la sección de body, elige la opción Raw e introduce el siguiente código:
     
 ```
 grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=daviplata
@@ -65,3 +65,4 @@ grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=davi
 5.  En este caso es necesario realizar el cambio en esta línea del Client ID (Es el mismo consumer Key encontrado en su aplicación) y del Client Secret (Es el mismo Consumer Secret encontrado en su aplicación) a partir de la información creada por la aplicación, más abajo encontramos la información del SCOPE el cual aparece relacionado y también debe ser cargado dentro de esta línea, en el ejemplo el de "daviplata".
     
 6.  Al tener cargada esta información podemos realizar el consumo de la API, para este proceso debemos dar clic en el Postman en el botón "Enviar".
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/a6d78e74-2f07-4140-8a39-17c211ef6fd3)
