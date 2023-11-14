@@ -74,8 +74,7 @@ grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=davi
 1.  Abre la colección creada y haz clic en la opción el botón de **"..."**, después de esto haz clic en la opción de **"Add Request"**.
 > **Como se observa en la Imagen 6.** 
     
-2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (2_CompraDaviplata).
-> **Como se observa en la Imagen 6 y 7.** 
+2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (2_CompraDaviplata).> **Como se observa en la Imagen 6 y 7.** 
 
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/1ff9801d-2ad0-4d2e-a97b-b51e9446187d)
     
