@@ -106,12 +106,13 @@ Headers:
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/4e15c60a-3f33-42bc-9fb0-73dd342f4117)
 
 ## **Paso 5: API ReadOTP (Solo Lab)**
-Permite simular la recepción de la OTP en el celular del cliente. Este API solo aplica para el ambiente de laboratorio pues en producción la OTP se envía al celular en el cual se está haciendo la transacción.
+**Permite simular la recepción de la OTP en el celular del cliente. Este API solo aplica para el ambiente de laboratorio pues en producción la OTP se envía al celular en el cual se está haciendo la transacción.**
 
  1.  Abre la colección creada y haz clic en la opción el botón de **"..."**, después de esto haz clic en la opción de **"Add Request"**.
 > **Como se observa en la Imagen 6.** 
     
  2. En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (3_ReadOTP).      *Como se observa en la Imagen 6 y 7.*
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/01c8b66a-3178-4081-b987-8304b6d6e8e5)
 
  3. Para generar un OTP con Daviplata, es  necesario cargar:
