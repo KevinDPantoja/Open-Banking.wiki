@@ -68,3 +68,46 @@ grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=davi
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/a6d78e74-2f07-4140-8a39-17c211ef6fd3)
 > **Imagen 12.** 
 
+
+## **Paso 4: Agregar API Confirmardaviplata**
+
+1.  Abre la colección creada y haz clic en la opción el botón de **"..."**, después de esto haz clic en la opción de **"Add Request"**.
+> **Como se observa en la Imagen 6.** 
+    
+2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (2_CompraDaviplata).
+> **Como se observa en la Imagen 6 y 7.** 
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/1ff9801d-2ad0-4d2e-a97b-b51e9446187d)
+    
+3.  Para crear una compra con DaviPlata a través de Postman, se debe configurar la siguiente información:
+
+Método: POST
+URL: https://apislab.daviplata.com/daviplata/v1/compra
+Headers: 
+- Es necesario cargar el Accept y Content-Type  de la  APIanterior OAUTH SERVER2SERVE
+- KEY: x-ibm-client-id
+- VALUE: access_token generado en la API OAUTH SERVER2SERVER
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/750dfa32-e72d-478d-be52-44896f53ee27)
+
+
+
+
+4.  En la sección de Body, elegimos la opción Raw e introducimos el siguiente código:
+```
+{
+"valor":  "50",
+"numeroIdentificacion":  "REPLACE",
+"tipoDocumento":  "REPLACE"
+}
+```
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/2ac1b14b-7011-4d95-8e76-cf59c0f2820b)
+5. Al dar clic sobre el botón "SEND" se enviará la solicitud a la API. La respuesta se mostrará en la sección de "Response". En este caso, la respuesta será la siguiente:
+```
+{
+"idSessionToken":  "10421393",
+"fechaExpiracionToken":  "2023-11-14T09:46:28.657-05:00"
+}
+```
+
+![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/4e15c60a-3f33-42bc-9fb0-73dd342f4117)
+
