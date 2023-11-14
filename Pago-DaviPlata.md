@@ -141,5 +141,3 @@ Headers:
 }
 ```
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/39b98de6-0b07-4c90-bac1-d49e89772b8a)
-
-
