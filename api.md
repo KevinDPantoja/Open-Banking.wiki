@@ -76,6 +76,7 @@ grant_type=client_credentials&client_id=REPLACE&client_secret=REPLACE&scope=davi
     
 2.  En esta ventana asigna datos en el campo de "Name Request", se sugiere colocar un índice con el número del orden del llamado de la API y el nombre de la API. (2_CompraDaviplata).
 > **Como se observa en la Imagen 6 y 7.** 
+
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/1ff9801d-2ad0-4d2e-a97b-b51e9446187d)
     
 3.  Para crear una compra con DaviPlata a través de Postman, se debe configurar la siguiente información:
@@ -108,6 +109,5 @@ Headers:
 "fechaExpiracionToken":  "2023-11-14T09:46:28.657-05:00"
 }
 ```
-
 ![image](https://github.com/KevinDPantoja/Open-Banking/assets/85516749/4e15c60a-3f33-42bc-9fb0-73dd342f4117)
 
