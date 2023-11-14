@@ -3,8 +3,8 @@
 **Davivienda**
 
 * [Configuración inicial](Configuración-inicial-Daviplata)
-* [API Pago DaviPlata](api)
-* [Pago Recurrente](api)
+* [API Pago DaviPlata](Pago-DaviPlata)
+* [Pago Recurrente](Pago-Recurrente-DaviPlata)
 
 **Open Bank Project**
 
